@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo-Elements Example</title>
+  <style>
+    p::first-letter {
+      font-size: 200%;
+      color: red;
+    }
+
+    p::first-line {
+      font-weight: bold;
+      color: blue;
+    }
+
+    h1::before {
+      content: "🌟 ";
+      
+    }
+
+    h1::after {
+      content: " 🌟";
+      
+    }
+
+    ::selection {
+      background-color: yellow;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome</h1>
+
+  <p>
+    This is a sample paragraph to show how pseudo-elements work. 
+    The first letter and the first line look different.
+    Try selecting this text to see ::selection effect.
+  </p>
+
+</body>
+</html>
